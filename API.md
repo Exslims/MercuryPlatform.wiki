@@ -1,4 +1,4 @@
-<table>
+<table width="100%">
     <thead>
     <tr>
         <th>Path</th>
@@ -25,7 +25,6 @@
     <tr>
         <td>minuteStep</td>
         <td>number</td>
-        <td>1</td>
         <td></td>
     </tr>
     </tbody>
