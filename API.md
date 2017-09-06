@@ -1,1 +1,32 @@
-API
+<table>
+    <thead>
+    <tr>
+        <th>Path</th>
+        <th>Type</th>
+        <th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td>value</td>
+        <td>Date</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>showSeconds</td>
+        <td>boolean</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>hourStep</td>
+        <td>number</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>minuteStep</td>
+        <td>number</td>
+        <td>1</td>
+        <td></td>
+    </tr>
+    </tbody>
+</table>
