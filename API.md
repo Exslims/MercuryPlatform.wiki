@@ -57,5 +57,10 @@
         <td>WS</td>
         <td>Вебсокет на версии пользователей для диаграммы</td>
     </tr>
+    <tr>
+        <td>/informations/errorTracker</td>
+        <td>WS</td>
+        <td>Вебсокет на ошибки присылаемые с клиентов</td>
+    </tr>
     </tbody>
 </table>
