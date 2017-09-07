@@ -3,36 +3,59 @@
     <tr>
         <th>Path</th>
         <th>Method</th>
-        <th>Type</th>
         <th>Description</th>
     </tr>
     </thead>
     <tbody>
     <tr>
-        <td></td>
+        <td>/operations/prepare</td>
         <td>POST</td>
-        <td>Rest</td>
+        <td>Подготовка сервера, отправляется джарник на подготовку</td>
+    </tr>
+    <tr>
+        <td>/operations/startServer</td>
+        <td>POST</td>
+        <td>Старт сервера</td>
+    </tr>
+    <tr>
+        <td>/operations/startUpdate</td>
+        <td>POST</td>
         <td>Старт обновления</td>
     </tr>
     <tr>
-        <td></td>
-        <td>WebSocket</td>
+        <td>/operations/stop</td>
+        <td>POST</td>
+        <td>Стоп сервера</td>
+    </tr>
+    <tr>
+        <td>/informations/status</td>
+        <td>WS</td>
+        <td>Вебсокет на статус сервера, статус можеть быть как Ready to start ->Pending -> Online -> Stopped</td>
+    </tr>
+    <tr>
+        <td>/informations/online</td>
+        <td>WS</td>
         <td>Вебсокет на онлайн</td>
     </tr>
     <tr>
-        <td>showSeconds</td>
-        <td>boolean</td>
-        <td></td>
+        <td>/informations/queueStatus</td>
+        <td>WS</td>
+        <td>Вебсокет на статус очереди, количество юзеров в очереди</td>
     </tr>
     <tr>
-        <td>hourStep</td>
-        <td>number</td>
-        <td></td>
+        <td>/informations/updateCount</td>
+        <td>WS</td>
+        <td>Вебсокет на количество обновлений</td>
     </tr>
     <tr>
-        <td>minuteStep</td>
-        <td>number</td>
-        <td></td>
+        <td>/informations/uniqueUsers</td>
+        <td>WS</td>
+        <td>Вебсокет на количество уникальных пользователей</td>
+    </tr>
+    <tr>
+        <td>/informations/versionsData</td>
+        <td>WS</td>
+        <td>Вебсокет на версии пользователей для диаграммы</td>
     </tr>
     </tbody>
 </table>
